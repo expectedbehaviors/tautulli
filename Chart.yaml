@@ -3,7 +3,7 @@ name: tautulli
 description: Tautulli — Plex statistics and monitoring. bjw-s app-template baseline; use OIDC at ingress.
 type: application
 version: 1.0.0
-appVersion: "2.16.0"
+appVersion: "1.0.0"
 kubeVersion: ">=1.28.0-0"
 home: https://github.com/Tautulli/Tautulli
 keywords:
